@@ -1,25 +1,221 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Looks Salon Kankarbagh — Concept Mockup</title><meta name="description" content="Concept homepage mockup for Looks Salon Kankarbagh, PC Colony, Kankarbagh, Patna. Sample content for illustration.">
-<style>*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;color:#1a1a1a;background:#f2f2f2}
-.banner{background:#333333;color:#fff;text-align:center;padding:10px 16px;font-family:Arial,sans-serif;font-size:13px}
-header{padding:72px 24px 56px;text-align:center;background:linear-gradient(160deg,#333333,#000000cc);color:#fff}
-header p{font-family:Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;font-size:12px;opacity:.85}
-h1{font-size:clamp(34px,6vw,64px);margin:12px auto;max-width:900px;line-height:1.05}
-.sub{font-family:Arial,sans-serif;font-size:18px;max-width:680px;margin:0 auto 28px;opacity:.92}
-.btn{display:inline-block;background:#fff;color:#333333;padding:14px 28px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;text-decoration:none}
-main{max-width:1080px;margin:0 auto;padding:56px 24px}
-h2{font-size:32px;text-align:center} .note{text-align:center;font-family:Arial,sans-serif;color:#555}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:32px}
-.card{background:#fff;border-radius:18px;padding:26px;box-shadow:0 8px 30px #0001}
-.card h3{margin-top:0;color:#333333} .card p{font-family:Arial,sans-serif;color:#444;line-height:1.55}
-.tag{font-family:Arial,sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#333333;font-weight:700}
-.cta{text-align:center;background:#333333;color:#fff;border-radius:24px;padding:44px 24px;margin-top:48px}
-.cta .btn{margin-top:10px} footer{text-align:center;padding:28px;font-family:Arial,sans-serif;font-size:13px;color:#555}
-</style></head><body>
-<div class="banner">Concept mockup by Pushkar Mishra / Ezsites, Patna — not the official website. Sample content for illustration.</div>
-<header><p>PC Colony, Kankarbagh, Patna</p><h1>Looks Salon Kankarbagh</h1><p class="sub">Bridal glam, hair and beauty — reserve your slot before wedding-season dates fill.</p><a class="btn" href="#book">Book / Enquire on WhatsApp</a></header>
-<main><h2>Services</h2><p class="note">Sample services &amp; placeholders — the real site would use actual services, prices and photos.</p>
-<div class="grid"><div class="card"><p class="tag">Sample</p><h3>Bridal Makeup</h3><p>Sample package — reserve your bridal slot</p></div><div class="card"><p class="tag">Sample</p><h3>Hair Design &amp; Colour</h3><p>Sample service — cuts, colour, styling</p></div><div class="card"><p class="tag">Sample</p><h3>Skin &amp; Spa</h3><p>Sample service — facials &amp; rituals</p></div><div class="card"><p class="tag">Sample</p><h3>Party Looks</h3><p>Sample package — engagement &amp; reception</p></div></div>
-<section class="cta" id="book"><h2>Ready when you are</h2><p style="font-family:Arial,sans-serif">One-tap WhatsApp booking, Google Maps directions and real photos would go here on the official site.</p><a class="btn" href="#book">Start a WhatsApp enquiry (sample)</a></section>
-</main><footer>Concept mockup by Pushkar Mishra / Ezsites, Patna — not the official website of Looks Salon Kankarbagh. Sample content for illustration; no real prices, photos or testimonials shown.</footer>
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Looks Salon Kankarbagh, Patna — Concept Homepage</title>
+<meta name="description" content="Concept local booking homepage for Looks Salon Kankarbagh, PC Colony, Patna. Bridal packages, hair and skin services. Sample content by Ezsites — not the official website.">
+<meta property="og:title" content="Looks Salon Kankarbagh, Patna — Concept Homepage">
+<meta property="og:description" content="Bridal morning, Kankarbagh. Concept sample by Pushkar Mishra / Ezsites — not official, no franchise endorsement implied.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M12 60V32a20 20 0 0 1 40 0v28z' fill='%235C2E35'/%3E%3Cpath d='M22 60V34a10 10 0 0 1 20 0v26z' fill='%23F3C6A5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--rosewood:#5C2E35;--rosewood-d:#3E1E24;--peach:#F6DFCE;--peach-2:#F3C6A5;--cocoa:#2E1F1A;--blush:#C98A7D;--paper:#FBF3EA;--muted:#6B554C}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Mulish,system-ui,sans-serif;background:var(--paper);color:var(--cocoa);font-size:17px;line-height:1.65;overflow-x:hidden}
+::selection{background:var(--rosewood);color:var(--peach)}:focus-visible{outline:3px solid var(--rosewood);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--rosewood-d);color:#fff;padding:12px 18px;z-index:99}.skip:focus{left:8px;top:8px}
+.banner{background:var(--rosewood-d);color:var(--peach);text-align:center;padding:10px 16px;font-size:.92rem;font-weight:700}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(18px,5vw,56px);background:rgba(251,243,234,.93);backdrop-filter:blur(10px);border-bottom:1px solid #E4CDB8}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600;color:var(--rosewood-d);text-decoration:none;line-height:1}
+.logo em{color:var(--blush)}
+.navlinks{display:flex;gap:26px;align-items:center}.navlinks a{color:var(--cocoa);text-decoration:none;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.navlinks a:hover{color:var(--rosewood);text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 30px;background:var(--rosewood);color:var(--paper);font-weight:800;text-decoration:none;border-radius:999px;transition:transform .2s,background .2s}
+.btn:hover{background:var(--rosewood-d);transform:translateY(-2px)}.btn:active{transform:translateY(0)}
+.btn.light{background:var(--peach);color:var(--rosewood-d)}.btn.light:hover{background:var(--peach-2)}
+.btn.ghost{background:transparent;color:var(--rosewood);border:2px solid var(--rosewood)}
+.btn.small{min-height:46px;padding:9px 22px}
+/* HERO — bridal arches, warm dark */
+.hero{background:radial-gradient(900px 520px at 85% -10%,#7A4049 0,transparent 60%),var(--rosewood-d);color:var(--paper);padding:clamp(48px,7vw,92px) clamp(18px,5vw,56px) 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,72px);max-width:1240px;margin:auto;align-items:center}
+.place{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem;color:var(--peach-2)}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;line-height:.98;font-size:clamp(3.2rem,8.5vw,7rem);margin:16px 0 20px}
+h1 em{font-style:italic;color:var(--peach-2)}
+.lede{font-size:clamp(1.05rem,2vw,1.25rem);max-width:42ch;color:#EAD9C8}
+.hero-cta{display:flex;flex-wrap:wrap;gap:16px;margin:34px 0 18px}
+.hero-note{color:#C9AFA0;font-size:.95rem;padding-bottom:56px}
+.arches{display:flex;gap:18px;align-items:flex-end;justify-content:center}
+.arch{border-radius:999px 999px 0 0;border:1px solid rgba(246,223,206,.45);padding:26px 22px;display:flex;flex-direction:column;justify-content:flex-end;min-height:340px;width:31%}
+.arch b{font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:600;line-height:1.1;display:block}
+.arch span{font-size:.92rem;color:#EAD9C8}
+.arch.a1{background:linear-gradient(180deg,#8A4A52,#5C2E35);min-height:300px}
+.arch.a2{background:linear-gradient(180deg,var(--peach-2),#D99E78);color:var(--rosewood-d);min-height:400px}
+.arch.a2 span{color:#5C3A30}
+.arch.a3{background:linear-gradient(180deg,#4A262D,#33191F);min-height:340px}
+section{padding:clamp(56px,8vw,100px) clamp(18px,5vw,56px)}.wrap{max-width:1240px;margin:auto}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;line-height:1.02;font-size:clamp(2.4rem,5.5vw,4.2rem);color:var(--rosewood-d);margin-bottom:16px}
+h2 em{font-style:italic;color:var(--blush)}
+.sub{max-width:58ch;color:var(--muted);font-size:1.08rem}
+.sample{display:inline-block;background:var(--peach);color:var(--rosewood-d);font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:18px}
+/* bridal packages */
+.bridal{background:linear-gradient(180deg,var(--paper),var(--peach))}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px;align-items:stretch}
+.pack{background:var(--paper);border:1px solid #E4CDB8;border-radius:180px 180px 22px 22px;padding:52px 30px 34px;text-align:center;display:flex;flex-direction:column}
+.pack h3{font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:600;color:var(--rosewood-d);line-height:1.1}
+.price{font-family:"Cormorant Garamond",serif;font-size:2.6rem;color:var(--rosewood);margin:14px 0 2px;line-height:1}
+.price small{font-family:Mulish,sans-serif;font-size:.9rem;font-weight:700;color:var(--muted)}
+.pack ul{list-style:none;padding:0;margin:20px 0 28px;display:grid;gap:10px;color:var(--muted)}
+.pack .btn{margin-top:auto}
+.pack.featured{background:var(--rosewood);color:var(--paper);border-color:var(--rosewood);transform:translateY(-16px);box-shadow:0 28px 50px rgba(62,30,36,.28)}
+.pack.featured h3{color:var(--paper)}.pack.featured .price{color:var(--peach-2)}
+.pack.featured ul{color:#EAD9C8}.pack.featured .price small{color:#EAD9C8}
+.tag{align-self:center;background:var(--peach-2);color:var(--rosewood-d);font-weight:800;padding:4px 14px;border-radius:999px;font-size:.85rem;margin-bottom:16px}
+.note{color:var(--muted);margin-top:16px}
+/* bridal morning timeline — a real sequence */
+.morning{background:var(--rosewood-d);color:var(--paper)}
+.morning h2{color:var(--paper)}.morning .sub{color:#D8BFA9}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:1px solid #6B4048}
+.step{padding:28px 24px 8px 0;border-right:1px solid #6B4048;padding-left:24px}
+.step:first-child{padding-left:0}.step:last-child{border-right:0}
+.step time{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.5rem;color:var(--peach-2)}
+.step h3{font-size:1.12rem;margin:8px 0 6px}.step p{color:#D8BFA9;font-size:.98rem}
+/* services editorial rows */
+.svc{margin-top:40px;border-top:1px solid #E4CDB8}
+.row{display:grid;grid-template-columns:1fr auto;gap:8px 28px;padding:22px 4px;border-bottom:1px solid #E4CDB8;align-items:baseline}
+.row h3{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600;color:var(--rosewood-d)}
+.row p{color:var(--muted);max-width:56ch}
+.row .from{font-weight:800;color:var(--rosewood);white-space:nowrap}
+.row .from small{display:block;font-weight:700;color:var(--muted);text-align:right}
+/* visit / faq */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
+.visit{background:var(--peach)}
+.visit address{font-style:normal;font-size:1.2rem;font-weight:700;line-height:1.7;color:var(--rosewood-d)}
+.hours{list-style:none;padding:0;margin-top:8px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #DDBFA4;font-weight:700}
+.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,72px)}
+details{border-top:1px solid #E4CDB8;padding:6px 0}details:last-child{border-bottom:1px solid #E4CDB8}
+summary{cursor:pointer;font-weight:800;font-size:1.08rem;padding:16px 4px;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:16px;color:var(--rosewood-d)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:"Cormorant Garamond",serif;font-size:1.6rem;line-height:1;color:var(--blush)}
+details[open] summary::after{content:"–"}details p{padding:0 4px 18px;color:var(--muted);max-width:62ch}
+.final{text-align:center;background:radial-gradient(800px 420px at 50% -20%,#7A4049 0,transparent 65%),var(--rosewood-d);color:var(--paper)}
+.final h2{color:var(--paper);font-size:clamp(2.8rem,7vw,5.4rem)}
+.final p{margin:0 auto 32px;max-width:46ch;color:#EAD9C8;font-size:1.1rem}
+footer{background:var(--rosewood-d);color:#D8BFA9;padding:20px clamp(18px,5vw,56px) 36px;border-top:1px solid #6B4048;overflow:hidden}
+.foot-word{font-family:"Cormorant Garamond",serif;line-height:.95;font-size:clamp(3rem,11vw,9.5rem);white-space:nowrap;color:var(--peach)}
+.foot-word em{font-style:italic;color:var(--blush)}
+.foot-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:30px;padding-top:20px;border-top:1px solid #6B4048}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease-out,transform .7s ease-out}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .navlinks a:not(.btn){display:none}
+ .hero-grid,.visit-grid,.faq-grid{grid-template-columns:1fr}
+ .arches{justify-content:flex-start}.arch{min-height:230px;padding:20px 16px}.arch.a2{min-height:290px}.arch.a1{min-height:210px}.arch.a3{min-height:250px}
+ .packs{grid-template-columns:1fr}.pack.featured{transform:none}
+ .steps{grid-template-columns:1fr 1fr}.step{border-right:0;padding-left:0}
+ .foot-word{white-space:normal}
+}
+@media(max-width:480px){.steps{grid-template-columns:1fr}.arch b{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn{transition:none}}
+</style></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="banner">Concept mockup by Pushkar Mishra / Ezsites — not the official website, and not endorsed by the Looks franchise.</div>
+<nav aria-label="Main">
+ <a class="logo" href="#top">Looks <em>Kankarbagh</em></a>
+ <div class="navlinks"><a href="#bridal">Bridal</a><a href="#services">Services</a><a href="#visit">Visit</a>
+ <a class="btn small" href="#contact">Book a visit</a></div>
+</nav>
+<main id="main">
+<header class="hero" id="top"><div class="hero-grid">
+ <div>
+  <p class="place">PC Colony · Kankarbagh · Patna</p>
+  <h1>Your bridal morning, <em>handled.</em></h1>
+  <p class="lede">Hair, makeup and calm, all in one chair in Kankarbagh — so the only thing you have to do on the day is arrive and glow.</p>
+  <div class="hero-cta"><a class="btn light" href="#contact">Check your date</a>
+  <a class="btn ghost" style="color:var(--peach);border-color:var(--peach)" href="#bridal">See bridal packages</a></div>
+  <p class="hero-note">Everyday hair, skin and grooming too — walk-ins welcome, appointments preferred on weekends.</p>
+ </div>
+ <div class="arches" aria-label="Salon highlights">
+  <div class="arch a1"><b>Hair</b><span>Cuts, colour &amp; styling</span></div>
+  <div class="arch a2"><b>Bridal</b><span>Makeup, draping &amp; party looks</span></div>
+  <div class="arch a3"><b>Skin</b><span>Facials &amp; pre-bridal care</span></div>
+ </div>
+</div></header>
+
+<section class="bridal" id="bridal"><div class="wrap reveal">
+ <span class="sample">Sample packages &amp; prices — concept only</span>
+ <h2>Bridal packages, <em>without the phone-tag</em></h2>
+ <p class="sub">Pick a package, check your date on WhatsApp, and lock it in. On the real local booking page these would be this outlet's actual packages and prices.</p>
+ <div class="packs">
+  <article class="pack"><h3>Party Ready</h3><p class="price">₹2,499<small> onwards*</small></p>
+   <ul><li>Party makeup</li><li>Hairstyling</li><li>Saree / outfit draping</li></ul>
+   <a class="btn ghost" href="#contact">Check a date</a></article>
+  <article class="pack featured"><span class="tag">Brides book this most</span><h3>The Bridal Morning</h3><p class="price">₹11,999<small> onwards*</small></p>
+   <ul><li>HD / airbrush bridal makeup</li><li>Bridal hairstyling &amp; draping</li><li>Lashes and touch-up kit</li><li>Pre-bridal consultation</li></ul>
+   <a class="btn light" href="#contact">Check my wedding date</a></article>
+  <article class="pack"><h3>Pre-Bridal Ritual</h3><p class="price">₹7,999<small> onwards*</small></p>
+   <ul><li>Facial &amp; glow sessions</li><li>Hair spa and manicure-pedicure</li><li>Planned across your wedding month</li></ul>
+   <a class="btn ghost" href="#contact">Plan my month</a></article>
+ </div>
+ <p class="note">*Sample prices for this concept mockup only — not this outlet's real pricing, and not franchise-approved.</p>
+</div></section>
+
+<section class="morning"><div class="wrap reveal">
+ <h2>How the morning <em>flows</em></h2>
+ <p class="sub">A sample wedding-day timeline, so you can picture it before you book.</p>
+ <div class="steps">
+  <div class="step"><time>First</time><h3>Skin prep</h3><p>Cleansing and hydration so makeup sits well and lasts through the pheras and photos.</p></div>
+  <div class="step"><time>Then</time><h3>Makeup</h3><p>Your chosen look, built slowly — checked in daylight before it is finished.</p></div>
+  <div class="step"><time>Next</time><h3>Hair &amp; draping</h3><p>Hairstyling, dupatta or saree draping, and jewellery setting assistance.</p></div>
+  <div class="step"><time>Finally</time><h3>Touch-up kit</h3><p>Blotting, lipstick and pins in your hand before you leave the chair.</p></div>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap reveal">
+ <span class="sample">Sample services &amp; prices</span>
+ <h2>Everyday salon, <em>done properly</em></h2>
+ <p class="sub">Not every visit is a wedding. These are the services Kankarbagh comes back for month after month.</p>
+ <div class="svc">
+  <div class="row"><div><h3>Haircut &amp; styling</h3><p>Consultation first, cut second — shaped to how you actually wear your hair.</p></div><p class="from">₹499<small>sample, onwards</small></p></div>
+  <div class="row"><div><h3>Colour &amp; highlights</h3><p>Global colour, balayage and grey coverage with a strand check before we begin.</p></div><p class="from">₹2,999<small>sample, onwards</small></p></div>
+  <div class="row"><div><h3>Facials &amp; skin care</h3><p>Clean-ups to glow facials, matched to your skin on the day, not a fixed script.</p></div><p class="from">₹999<small>sample, onwards</small></p></div>
+  <div class="row"><div><h3>Manicure &amp; pedicure</h3><p>Soak, shape, polish — the quiet hour your hands and feet have been asking for.</p></div><p class="from">₹799<small>sample, onwards</small></p></div>
+  <div class="row"><div><h3>Waxing &amp; threading</h3><p>Quick, hygienic essentials with single-use applicators as standard.</p></div><p class="from">₹299<small>sample, onwards</small></p></div>
+ </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap visit-grid reveal">
+ <div><h2>Visit us in <em>Kankarbagh</em></h2>
+  <address>Looks Salon Kankarbagh<br>PC Colony, Kankarbagh<br>Patna, Bihar</address>
+  <p class="note">On the live booking page this section would carry a Google Maps pin, parking notes and a directions button.</p></div>
+ <div id="contact">
+  <h2 style="font-size:clamp(1.9rem,4vw,2.8rem)">Hours &amp; booking</h2>
+  <ul class="hours">
+   <li><span>Monday – Sunday</span><span>Sample: 10 AM – 8 PM</span></li>
+   <li><span>Bridal bookings</span><span>By appointment</span></li>
+   <li><span>Weekends</span><span>Book ahead</span></li>
+  </ul>
+  <p style="margin-top:24px"><a class="btn" href="#contact" aria-label="WhatsApp booking placeholder for this concept">Book on WhatsApp (sample link)</a></p>
+  <p class="note">Sample placeholder — the real page would open WhatsApp with your chosen service and date prefilled. No phone number is shown on this concept.</p>
+ </div>
+</div></section>
+
+<section><div class="wrap faq-grid reveal">
+ <div><h2>Before you <em>book</em></h2><p class="sub">The questions brides and regulars ask this outlet most.</p></div>
+ <div>
+  <details><summary>How early should I book my bridal date?</summary><p>Wedding-season dates go first. Checking your date a few months ahead is safest; the booking page would show real availability instead of guesswork.</p></details>
+  <details><summary>Do you offer a makeup trial?</summary><p>A trial session before the wedding lets you see the look, test products on your skin and adjust. Trial pricing would be listed clearly on the real page.</p></details>
+  <details><summary>Can my family get ready at the same time?</summary><p>Party makeup and hairstyling for family members can be booked alongside the bride, subject to chairs and artists on the day.</p></details>
+  <details><summary>Is this the official Looks website?</summary><p>No. This is a concept mockup of a local booking page for this Kankarbagh outlet, made by Pushkar Mishra / Ezsites. It is not the official website and implies no franchise endorsement.</p></details>
+ </div>
+</div></section>
+
+<section class="final"><div class="wrap reveal">
+ <h2>Your date won't<br><em>wait.</em></h2>
+ <p>Wedding-season chairs fill quietly and early. Check your date now, then relax about everything else.</p>
+ <a class="btn light" href="#contact">Check my date</a>
+</div></section>
+</main>
+<footer>
+ <div class="foot-word" aria-hidden="true">Looks <em>Kankarbagh</em></div>
+ <div class="foot-meta">
+  <span>Looks Salon Kankarbagh · PC Colony, Kankarbagh, Patna</span>
+  <span>Concept mockup by Pushkar Mishra / Ezsites — not the official website, no franchise endorsement implied. Sample prices, hours and content.</span>
+ </div>
+</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 </body></html>
